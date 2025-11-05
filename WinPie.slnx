@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WinPie/WinPie.vcxproj" Id="2df996ce-06da-4dbd-80b2-31740911acbc" />
+</Solution>
