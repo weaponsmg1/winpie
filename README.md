@@ -1,4 +1,4 @@
-# Win Pie
+# WinPie
 
 ![Banner](https://github.com/user-attachments/assets/dc5bd5f3-b630-4d97-9a0f-e3e496b3a6c1)
 
