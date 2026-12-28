@@ -28,19 +28,14 @@ When you first run WinPie, a menu folder (`C:\WinPie` by default, changeable in 
 
 # Screenshots
 
-### Fluent Node Chain
 ![Node Chain](assets/nodechain.png)
 
-### Nested Submenu
 ![Nested Submenu](assets/nodechain-nested.png)
 
-### Native Fluent Settings
 ![Settings General](assets/settings-general.png)
 
-### Theme Studio & Live Preview
 ![Theme Studio](assets/settings-studio.png)
 
-### Menu & Windows Icons
 ![Menu & Icons](assets/settings-icons.png)
 
 # Build from Source
