@@ -15,26 +15,38 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Pie.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
+    <ClCompile Include="main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Types.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="JsonUtil.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="ThemeManager.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="ConfigManager.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="IconManager.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="D2DDevice.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="D2DDrawHelper.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="OverlayMenu.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="SettingsControls.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="SettingsUI.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="TrayManager.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="WinPieApp.cpp"><Filter>Source Files</Filter></ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Pie.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
+    <ClInclude Include="Types.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="JsonUtil.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="ThemeManager.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="ConfigManager.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="IconManager.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="D2DDevice.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="D2DDrawHelper.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="OverlayMenu.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="SettingsControls.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="SettingsUI.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="TrayManager.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="WinPieApp.h"><Filter>Header Files</Filter></ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="appicon.rc">
-      <Filter>Resource Files</Filter>
-    </ResourceCompile>
+    <ResourceCompile Include="appicon.rc"><Filter>Resource Files</Filter></ResourceCompile>
   </ItemGroup>
   <ItemGroup>
-    <Image Include="icon.ico">
-      <Filter>Resource Files</Filter>
-    </Image>
+    <Image Include="icon.ico"><Filter>Resource Files</Filter></Image>
   </ItemGroup>
 </Project>

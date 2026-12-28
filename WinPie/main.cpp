@@ -1,7 +1,6 @@
-#include "Pie.h"
+#include "WinPieApp.h"
 
 int APIENTRY wWinMain(HINSTANCE hInst, HINSTANCE, LPWSTR, int)
 {
-    WinPieApp app(hInst);
-    return app.Run();
+    return g_App.Run(hInst);
 }
